@@ -133,12 +133,12 @@ Gelecekte yazılacak blog postlar için todo listesi.
 ## Zaten Yazılmış (Referans)
 
 ### ✅ PackageSpy: Package Repository Secret Scanning
-- **Blog Post:** [2026-02-14-package-repository-secret-scanning.md](_posts/2026-02-14-package-repository-secret-scanning.md)
+- **Blog Post:** [2026-02-14-package-repository-secret-scanning.md](../../_posts/2026-02-14-package-repository-secret-scanning.md)
 - **Repository:** https://github.com/aydinnyunus/PackageSpy
 - **Durum:** ✅ Tamamlandı
 
 ### ✅ IP Address Classification Inconsistencies
-- **Blog Post:** [2026-02-21-ip-address-classification-inconsistencies.md](_posts/2026-02-21-ip-address-classification-inconsistencies.md)
+- **Blog Post:** [2026-02-21-ip-address-classification-inconsistencies.md](../../_posts/2026-02-21-ip-address-classification-inconsistencies.md)
 - **Repository:** https://github.com/aydinnyunus/ipValidator
 - **Durum:** ✅ Tamamlandı
 

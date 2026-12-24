@@ -37,4 +37,6 @@ exclude:
   - node_modules
   - vendor
   - README.md
+  - docs
+  - out.json
 

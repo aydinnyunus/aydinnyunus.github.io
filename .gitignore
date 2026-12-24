@@ -7,3 +7,7 @@ vendor/
 .DS_Store
 .cursor/
 plan.md
+
+/.playwright-mcp/
+/.pi/tasks/
+/out.json
